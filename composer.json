@@ -30,7 +30,7 @@
     "require": {
         "php": ">=7.2",
         "psr/cache": "^1.0",
-        "composer/installers": "~1.0",
+        "composer/installers": "~1.0 || ^2.4",
         "guzzlehttp/guzzle": "~6.0|~7.0",
         "google/apiclient": "^2.4"
     },
